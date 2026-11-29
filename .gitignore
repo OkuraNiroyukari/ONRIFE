@@ -1,0 +1,16 @@
+﻿# build outputs
+out/
+release/
+dist/
+*.exe
+!installer/*.exe
+
+# engines & models (large binaries)
+engines/
+
+# IDE / OS
+.vscode/
+*.user
+*.suo
+Thumbs.db
+.DS_Store

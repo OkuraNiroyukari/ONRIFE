@@ -1,0 +1,25 @@
+﻿ONRIFE 1.0 源码说明
+===================
+
+仓库不包含以下二进制（体积过大 / 版权原因），运行前需要自行补齐。
+
+1) 引擎目录 engines\（整体缺失）
+   engines\ffmpeg\bin\ffmpeg.exe
+   engines\ffmpeg\bin\ffprobe.exe
+   engines\rife\            rife-ncnn-vulkan 及其 models（rife-v4.6 等）
+   engines\realesrgan\      realesrgan-ncnn-vulkan 及其 models
+   engines\waifu2x\         waifu2x-ncnn-vulkan 及其 models-cunet
+
+   来源：
+   - FFmpeg      https://www.gyan.dev/ffmpeg/builds/
+   - RIFE        https://github.com/nihui/rife-ncnn-vulkan
+   - Real-ESRGAN https://github.com/xinntao/Real-ESRGAN/releases
+   - waifu2x     https://github.com/nihui/waifu2x-ncnn-vulkan
+
+2) 图标资源 assets\icon.ico / icon.png（已包含，若替换请保持文件名）
+
+3) 安装包内的 uninstall.exe 由 installer\Uninstaller.cs 编译产生，
+   build-setup.ps1 会自动生成，不需要手动准备。
+
+目录结构：捕获 payload 时会打包 ONRIFE.exe、assets、engines、uninstall.exe。
+缺失 engines 时程序能启动，但超分 / 补帧会提示「引擎未就绪」。
